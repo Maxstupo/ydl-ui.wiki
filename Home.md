@@ -3,6 +3,9 @@
 ## [[ Installation / Prerequisites|installation]]
 Everything you need to know about setting up YDL-UI.
 
+## [[Interface]]
+Explanation detailing what each part of the YDL-UI interface does.
+
 ## [[Examples|examples]]
 A collection of examples, demonstrating common tasks within the YDL-UI (downloading/filtering individual videos/playlists)
 
