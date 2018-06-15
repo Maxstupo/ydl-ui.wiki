@@ -1,6 +1,7 @@
 * [[Home]]
 * Getting Started
   * [[Installation]]
+  * [[Interface]]
   * [[Settings]]
 * Technical
   * [[Supported Sites]]
