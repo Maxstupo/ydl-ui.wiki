@@ -1,4 +1,4 @@
-Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-dl/blob/2018.06.04/docs/supportedsites.md).
+Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-dl/blob/2018.06.14/docs/supportedsites.md).
 
  - **1tv**: Первый канал
  - **1up.com**
@@ -894,6 +894,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **tvigle**: Интернет-телевидение Tvigle.ru
  - **tvland.com**
  - **TVN24**
+ - **TVNet**
  - **TVNoe**
  - **TVNow**
  - **TVNowList**
