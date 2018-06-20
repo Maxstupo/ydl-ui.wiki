@@ -35,3 +35,37 @@ If the "Preferred?" checkbox is ticked, the best video will be downloaded up to 
 
 The "Fallback?" checkbox provides fallback in case of the video not having the available metadata defining the resolution/frame rate, if this is the case the criteria that has missing metadata will be ignored, and the download won't be aborted. 
 
+## Video Selection
+These interface controls are used to define certain criteria that each video must have in order to be downloaded.
+
+Below is a list of the more complex controls that aren't self explanatory. 
+#### Match Title
+A caseless substring or [RegEx](https://en.wikipedia.org/wiki/Regular_expression) that the video title must contain/match for it to be downloaded.
+
+For a helpful RegEx editor try [RegExr](https://regexr.com/).
+
+#### Reject Title
+The reject title option is operated like the "Match Title" option except it has the opposite effect, any video title that matches this option will not be downloaded.
+
+#### Max Downloads
+The total number of downloads each video downloader instance can download, once the download has reached this limit it will abort.
+Note: If you are downloading multiple URLs this limit will be for each of the URLs, and not a global limit (aka each video downloader instance).
+
+#### Match Filter 
+This option allows for custom filtering (e.g. filter by video like count, comment count, etc).
+All keywords used for the filename template are supported.
+
+> Specify any key to match if the key is 
+> present, !key to check if the key is not present, key > NUMBER (like "comment_count > 12", also works with >=, <, 
+> <=, !=, =) to compare against a number, key = 'LITERAL' (like "uploader = 'Mike Smith'", also works with !=) to 
+> match against a string literal and & to require multiple matches. Values which are not known are excluded unless you
+> put a question mark (?) after the operator. For example, to only match videos that have
+> been liked more than 100 times and disliked less than 50 times (or the dislike
+> functionality is not available at the given service), but who also have a description, use --match-filter 
+> "like_count > 100 & dislike_count <? 50 & description"
+
+The above snippet was from [youtube-dl docs](https://github.com/rg3/youtube-dl#video-selection).
+
+## Custom Format Selector
+This option allows you to override the auto-generated format selector that is created by the video quality & frame rate radio buttons.
+For detailed information about using a custom format selector view [youtube-dl docs](https://github.com/rg3/youtube-dl#format-selection).
