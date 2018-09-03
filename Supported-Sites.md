@@ -1,4 +1,4 @@
-Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-dl/blob/2018.06.14/docs/supportedsites.md).
+Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-dl/blob/2018.09.01/docs/supportedsites.md).
 
  - **1tv**: Первый канал
  - **1up.com**
@@ -57,6 +57,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **archive.org**: archive.org videos
  - **ARD**
  - **ARD:mediathek**
+ - **ARDBetaMediathek**
  - **Arkena**
  - **arte.tv**
  - **arte.tv:+7**
@@ -109,6 +110,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **BiliBili**
  - **BioBioChileTV**
  - **BIQLE**
+ - **BitChute**
+ - **BitChuteChannel**
  - **BleacherReport**
  - **BleacherReportCMS**
  - **blinkx**
@@ -190,7 +193,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Crackle**
  - **Criterion**
  - **CrooksAndLiars**
- - **Crunchyroll**
+ - **crunchyroll**
  - **crunchyroll:playlist**
  - **CSNNE**
  - **CSpan**: C-SPAN
@@ -267,6 +270,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Europa**
  - **EveryonesMixtape**
  - **ExpoTV**
+ - **Expressen**
  - **ExtremeTube**
  - **EyedoTV**
  - **facebook**
@@ -290,7 +294,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Foxgay**
  - **foxnews**: Fox News and Fox Business Video
  - **foxnews:article**
- - **foxnews:insider**
  - **FoxSports**
  - **france2.fr:generation-what**
  - **FranceCulture**
@@ -303,6 +306,9 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Freesound**
  - **freespeech.org**
  - **FreshLive**
+ - **FrontendMasters**
+ - **FrontendMastersCourse**
+ - **FrontendMastersLesson**
  - **Funimation**
  - **FunkChannel**
  - **FunkMix**
@@ -403,6 +409,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Ketnet**
  - **KhanAcademy**
  - **KickStarter**
+ - **KinoPoisk**
  - **KonserthusetPlay**
  - **kontrtube**: KontrTube.ru - Труба зовёт
  - **KrasView**: Красвью
@@ -456,6 +463,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **mangomolo:live**
  - **mangomolo:video**
  - **ManyVids**
+ - **Markiza**
+ - **MarkizaPage**
  - **massengeschmack.tv**
  - **MatchTV**
  - **MDR**: MDR.DE and KiKA
@@ -573,6 +582,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Normalboots**
  - **NosVideo**
  - **Nova**: TN.cz, Prásk.tv, Nova.cz, Novaplus.cz, FANDA.tv, Krásná.cz and Doma.cz
+ - **NovaEmbed**
  - **nowness**
  - **nowness:playlist**
  - **nowness:series**
@@ -588,7 +598,9 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **NRKSkole**: NRK Skole
  - **NRKTV**: NRK TV and NRK Radio
  - **NRKTVDirekte**: NRK TV Direkte and NRK Radio Direkte
+ - **NRKTVEpisode**
  - **NRKTVEpisodes**
+ - **NRKTVSeason**
  - **NRKTVSeries**
  - **ntv.ru**
  - **Nuvid**
@@ -666,6 +678,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **PrimeShareTV**
  - **PromptFile**
  - **prosiebensat1**: ProSiebenSat.1 Digital
+ - **puhutv**
+ - **puhutv:serie**
  - **Puls4**
  - **Pyvideo**
  - **qqmusic**: QQ音乐
@@ -688,6 +702,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **RaiPlayLive**
  - **RaiPlayPlaylist**
  - **RayWenderlich**
+ - **RayWenderlichCourse**
  - **RBMARadio**
  - **RDS**: RDS.ca
  - **RedBullTV**
@@ -812,6 +827,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **StretchInternet**
  - **SunPorno**
  - **SVT**
+ - **SVTPage**
  - **SVTPlay**: SVT Play and Öppet arkiv
  - **SVTSeries**
  - **SWRMediathek**
@@ -903,6 +919,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **tvp:embed**: Telewizja Polska
  - **tvp:series**
  - **TVPlayer**
+ - **TVPlayHome**
  - **Tweakers**
  - **twitch:chapter**
  - **twitch:clips**
@@ -992,6 +1009,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Vimple**: Vimple - one-click video hosting
  - **Vine**
  - **vine:user**
+ - **Viqeo**
  - **Viu**
  - **viu:ott**
  - **viu:playlist**
@@ -1083,6 +1101,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **YouNowLive**
  - **YouNowMoment**
  - **YouPorn**
+ - **YourPorn**
  - **YourUpload**
  - **youtube**: YouTube.com
  - **youtube:channel**: YouTube.com channels
