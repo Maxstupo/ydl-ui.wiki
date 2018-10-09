@@ -10,7 +10,7 @@ Explanation detailing what each part of the YDL-UI interface does.
 A collection of examples, demonstrating common tasks within the YDL-UI (downloading/filtering individual videos/playlists)
 
 ## [[Supported Sites]]
-Supported sites are handled by [youtube-dl](https://github.com/rg3/youtube-dl) since YDL-UI is just a UI that invokes youtube-dl and doesn't download anything.
+Supported sites are handled by [youtube-dl](https://github.com/rg3/youtube-dl/tree/2018.10.05) since YDL-UI is just a UI that invokes youtube-dl and doesn't download anything.
 The supported sites list for the currently packaged youtube-dl can be found on the [[Supported Sites]] page.
 
 ## [[Settings|settings]]
