@@ -17,7 +17,7 @@ Keywords that are unavailable for a specific video, will be replaced with "NA".
 
 Numeric keywords can have padding for example if you want to pad "playlist_index" with leading zeros to always have three digits use "%(playlist_index)03d"
 
-For more information regarding filename templates refer to [youtube-dl's section](https://github.com/rg3/youtube-dl/blob/2018.09.01/README.md#output-template) about them.
+For more information regarding filename templates refer to [youtube-dl's section](https://github.com/rg3/youtube-dl/blob/2018.10.05/README.md#output-template) about them.
 
 ## Download Archive
 The download archive textbox refers to a file containing previously downloaded videos, youtube-dl will not re-download any videos listed within this file.
@@ -64,8 +64,8 @@ All keywords used for the filename template are supported.
 > functionality is not available at the given service), but who also have a description, use --match-filter 
 > "like_count > 100 & dislike_count <? 50 & description"
 
-The above snippet was from [youtube-dl docs](https://github.com/rg3/youtube-dl/blob/2018.09.01/README.md#video-selection).
+The above snippet was from [youtube-dl docs](https://github.com/rg3/youtube-dl/blob/2018.10.05/README.md#video-selection).
 
 ## Custom Format Selector
 This option allows you to override the auto-generated format selector that is created by the video quality & frame rate radio buttons.
-For detailed information about using a custom format selector view [youtube-dl docs](https://github.com/rg3/youtube-dl/blob/2018.09.01/README.md#format-selection).
+For detailed information about using a custom format selector view [youtube-dl docs](https://github.com/rg3/youtube-dl/blob/2018.10.05/README.md#format-selection).
