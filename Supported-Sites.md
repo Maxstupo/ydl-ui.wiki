@@ -1,6 +1,6 @@
-Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-dl/blob/2018.09.01/docs/supportedsites.md).
+Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-dl/blob/2018.10.05/docs/supportedsites.md).
 
- - **1tv**: Первый канал
+  - **1tv**: Первый канал
  - **1up.com**
  - **20min**
  - **220.ro**
@@ -99,6 +99,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **bbc.co.uk:article**: BBC articles
  - **bbc.co.uk:iplayer:playlist**
  - **bbc.co.uk:playlist**
+ - **BBVTV**
  - **Beatport**
  - **Beeg**
  - **BehindKink**
@@ -252,6 +253,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **egghead:course**: egghead.io course
  - **egghead:lesson**: egghead.io lesson
  - **eHow**
+ - **EinsUndEinsTV**
  - **Einthusan**
  - **eitb.tv**
  - **EllenTube**
@@ -269,6 +271,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **EsriVideo**
  - **Europa**
  - **EveryonesMixtape**
+ - **EWETV**
  - **ExpoTV**
  - **Expressen**
  - **ExtremeTube**
@@ -328,6 +331,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Gfycat**
  - **GiantBomb**
  - **Giga**
+ - **GlattvisionTV**
  - **Glide**: Glide mobile video messages (glide.me)
  - **Globo**
  - **GloboArticle**
@@ -357,7 +361,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **HitRecord**
  - **HornBunny**
  - **HotNewHipHop**
- - **HotStar**
+ - **hotstar**
  - **hotstar:playlist**
  - **Howcast**
  - **HowStuffWorks**
@@ -495,6 +499,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Mixer:vod**
  - **MLB**
  - **Mnet**
+ - **MNetTV**
  - **MoeVideo**: LetitBit video services: moevideo.net, playreplay.net and videochart.net
  - **Mofosex**
  - **Mojvideo**
@@ -526,6 +531,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Myvi**
  - **MyVidster**
  - **MyviEmbed**
+ - **MyVisionTV**
  - **n-tv.de**
  - **natgeo**
  - **natgeo:episodeguide**
@@ -551,6 +557,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **netease:program**: 网易云音乐 - 电台节目
  - **netease:singer**: 网易云音乐 - 歌手
  - **netease:song**: 网易云音乐
+ - **NetPlus**
  - **Netzkino**
  - **Newgrounds**
  - **NewgroundsPlaylist**
@@ -627,6 +634,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **orf:iptv**: iptv.ORF.at
  - **orf:oe1**: Radio Österreich 1
  - **orf:tvthek**: ORF TVthek
+ - **OsnatelTV**
  - **PacktPub**
  - **PacktPubCourse**
  - **PandaTV**: 熊猫TV
@@ -687,6 +695,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **qqmusic:playlist**: QQ音乐 - 歌单
  - **qqmusic:singer**: QQ音乐 - 歌手
  - **qqmusic:toplist**: QQ音乐 - 排行榜
+ - **QuantumTV**
  - **Quickline**
  - **QuicklineLive**
  - **R7**
@@ -754,6 +763,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **safari**: safaribooksonline.com online video
  - **safari:api**
  - **safari:course**: safaribooksonline.com online courses
+ - **SAKTV**
  - **Sapo**: SAPO Vídeos
  - **savefrom.net**
  - **SBS**: sbs.com.au
@@ -848,6 +858,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **techtv.mit.edu**
  - **ted**
  - **Tele13**
+ - **Tele5**
  - **TeleBruxelles**
  - **Telecinco**: telecinco.es, cuatro.com and mediaset.es
  - **Telegraaf**
@@ -1035,12 +1046,14 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **vrv**
  - **vrv:series**
  - **VShare**
+ - **VTXTV**
  - **vube**: Vube.com
  - **VuClip**
  - **VVVVID**
  - **VyboryMos**
  - **Vzaar**
  - **Walla**
+ - **WalyTV**
  - **washingtonpost**
  - **washingtonpost:article**
  - **wat.tv**
