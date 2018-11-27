@@ -1,6 +1,6 @@
-Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-dl/blob/2018.10.05/docs/supportedsites.md).
+Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-dl/blob/2018.11.23/docs/supportedsites.md).
 
-  - **1tv**: Первый канал
+ - **1tv**: Первый канал
  - **1up.com**
  - **20min**
  - **220.ro**
@@ -85,8 +85,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **awaan:season**
  - **awaan:video**
  - **AZMedien**: AZ Medien videos
- - **AZMedienPlaylist**: AZ Medien playlists
- - **AZMedienShowPlaylist**: AZ Medien show playlists
  - **BaiduVideo**: 百度视频
  - **bambuser**
  - **bambuser:channel**
@@ -166,6 +164,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **chirbit**
  - **chirbit:profile**
  - **Cinchcast**
+ - **CiscoLiveSearch**
+ - **CiscoLiveSession**
  - **CJSW**
  - **cliphunter**
  - **Clippit**
@@ -179,6 +179,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Clyp**
  - **cmt.com**
  - **CNBC**
+ - **CNBCVideo**
  - **CNN**
  - **CNNArticle**
  - **CNNBlogs**
@@ -252,6 +253,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **EchoMsk**
  - **egghead:course**: egghead.io course
  - **egghead:lesson**: egghead.io lesson
+ - **ehftv**
  - **eHow**
  - **EinsUndEinsTV**
  - **Einthusan**
@@ -446,6 +448,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **limelight:channel**
  - **limelight:channel_list**
  - **LineTV**
+ - **linkedin:learning**
+ - **linkedin:learning:course**
  - **LiTV**
  - **LiveLeak**
  - **LiveLeakEmbed**
@@ -819,7 +823,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Spiegeltv**
  - **sport.francetvinfo.fr**
  - **Sport5**
- - **SportBoxEmbed**
+ - **SportBox**
  - **SportDeutschland**
  - **SpringboardPlatform**
  - **Sprout**
@@ -910,7 +914,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **TV2**
  - **tv2.hu**
  - **TV2Article**
- - **TV3**
  - **TV4**: tv4.se and tv4play.se
  - **TV5MondePlus**: TV5MONDE+
  - **TVA**
@@ -932,6 +935,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **TVPlayer**
  - **TVPlayHome**
  - **Tweakers**
+ - **TwitCasting**
  - **twitch:chapter**
  - **twitch:clips**
  - **twitch:profile**
@@ -1079,6 +1083,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **wrzuta.pl:playlist**
  - **WSJ**: Wall Street Journal
  - **WSJArticle**
+ - **WWE**
  - **XBef**
  - **XboxClips**
  - **XFileShare**: XFileShare based sites: DaClips, FileHoot, GorillaVid, MovPod, PowerWatch, Rapidvideo.ws, TheVideoBee, Vidto, Streamin.To, XVIDSTAGE, Vid ABC, VidBom, vidlo, RapidVideo.TV, FastVideo.me
@@ -1138,3 +1143,4 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **ZDF**
  - **ZDFChannel**
  - **zingmp3**: mp3.zing.vn
+ - **Zype**

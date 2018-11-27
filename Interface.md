@@ -1,3 +1,8 @@
+## Attention
+**This page describes the interface of YDL-UI below version 2.0.0**
+
+***
+
 ## URL
 The URL textbox describes the URL(s) to download, using the defined settings. It can be a single URL or a semi-colon separated list, specifying multiple URLs will open multiple youtube-dl downloader windows that will download each URL separately, whilst using the same settings. The "..." button beside the textbox will open a editor window that provides a clean way of adding multiple URLs.
 ![](https://i.gyazo.com/e5b9c508d5a210b7eb4999dac466cdd6.png)
