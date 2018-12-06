@@ -13,7 +13,3 @@ The supported sites list for the currently packaged youtube-dl can be found on t
 ## [[Settings|settings]]
 A short explanation of all the options in the settings window.
 
-## [[Troubleshooting|troubleshooting]]
-A collection of common mistakes, problems and known issues.
-
-
