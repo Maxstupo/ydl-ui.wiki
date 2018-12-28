@@ -1,4 +1,4 @@
-Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-dl/blob/2018.11.23/docs/supportedsites.md).
+Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-dl/blob/2018.12.17/docs/supportedsites.md).
 
  - **1tv**: Первый канал
  - **1up.com**
@@ -34,7 +34,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **AdobeTVShow**
  - **AdobeTVVideo**
  - **AdultSwim**
- - **aenetworks**: A+E Networks: A&E, Lifetime, History.com, FYI Network
+ - **aenetworks**: A+E Networks: A&E, Lifetime, History.com, FYI Network and History Vault
  - **afreecatv**: afreecatv.com
  - **AirMozilla**
  - **AliExpressLive**
@@ -377,7 +377,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **imdb**: Internet Movie Database trailers
  - **imdb:list**: Internet Movie Database lists
  - **Imgur**
- - **ImgurAlbum**
+ - **imgur:album**
+ - **imgur:gallery**
  - **Ina**
  - **Inc**
  - **IndavideoEmbed**
@@ -436,6 +437,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Le**: 乐视网
  - **Learnr**
  - **Lecture2Go**
+ - **Lecturio**
+ - **LecturioCourse**
  - **LEGO**
  - **Lemonde**
  - **Lenta**
@@ -854,6 +857,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **TastyTrade**
  - **TBS**
  - **TDSLifeway**
+ - **Teachable**
+ - **TeachableCourse**
  - **teachertube**: teachertube.com videos
  - **teachertube:user:collection**: teachertube.com user and collection videos
  - **TeachingChannel**
@@ -886,6 +891,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **ThisAmericanLife**
  - **ThisAV**
  - **ThisOldHouse**
+ - **TikTok**
+ - **TikTokUser**
  - **tinypic**: tinypic.com videos
  - **TMZ**
  - **TMZArticle**
@@ -960,8 +967,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **uol.com.br**
  - **uplynk**
  - **uplynk:preplay**
- - **Upskill**
- - **UpskillCourse**
  - **Urort**: NRK P3 Urørt
  - **URPlay**
  - **USANetwork**
@@ -980,6 +985,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **VevoPlaylist**
  - **VGTV**: VGTV, BTTV, FTV, Aftenposten and Aftonbladet
  - **vh1.com**
+ - **vhx:embed**
  - **Viafree**
  - **vice**
  - **vice:article**
