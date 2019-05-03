@@ -1,4 +1,4 @@
-Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-dl/blob/2018.12.17/docs/supportedsites.md).
+Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2019.04.30/docs/supportedsites.md).
 
  - **1tv**: Первый канал
  - **1up.com**
@@ -29,6 +29,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **acast:channel**
  - **AddAnime**
  - **ADN**: Anime Digital Network
+ - **AdobeConnect**
  - **AdobeTV**
  - **AdobeTVChannel**
  - **AdobeTVShow**
@@ -45,9 +46,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **AmericasTestKitchen**
  - **anderetijden**: npo.nl, ntr.nl, omroepwnl.nl, zapp.nl and npo3.nl
  - **AnimeOnDemand**
- - **anitube.se**
  - **Anvato**
- - **AnySex**
+ - **aol.com**
  - **APA**
  - **Aparat**
  - **AppleConnect**
@@ -104,6 +104,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Bellator**
  - **BellMedia**
  - **Bet**
+ - **bfi:player**
  - **Bigflix**
  - **Bild**: Bild.de
  - **BiliBili**
@@ -164,6 +165,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **chirbit**
  - **chirbit:profile**
  - **Cinchcast**
+ - **Cinemax**
  - **CiscoLiveSearch**
  - **CiscoLiveSession**
  - **CJSW**
@@ -201,6 +203,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **CSpan**: C-SPAN
  - **CtsNews**: 華視新聞
  - **CTVNews**
+ - **cu.ntv.co.jp**: Nippon Television Network
  - **Culturebox**
  - **CultureUnplugged**
  - **curiositystream**
@@ -236,8 +239,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **DouyuTV**: 斗鱼
  - **DPlay**
  - **DPlayIt**
- - **dramafever**
- - **dramafever:series**
  - **DRBonanza**
  - **Dropbox**
  - **DrTuber**
@@ -321,6 +322,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Fusion**
  - **Fux**
  - **FXNetworks**
+ - **Gaia**
  - **GameInformer**
  - **GameOne**
  - **gameone:playlist**
@@ -347,7 +349,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Groupon**
  - **Hark**
  - **hbo**
- - **hbo:episode**
  - **HearThisAt**
  - **Heise**
  - **HellPorno**
@@ -361,6 +362,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **hitbox**
  - **hitbox:live**
  - **HitRecord**
+ - **hketv**: 香港教育局教育電視 (HKETV) Educational Television, Hong Kong Educational Bureau
  - **HornBunny**
  - **HotNewHipHop**
  - **hotstar**
@@ -371,6 +373,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **HRTiPlaylist**
  - **Huajiao**: 花椒直播
  - **HuffPost**: Huffington Post
+ - **Hungama**
+ - **HungamaSong**
  - **Hypem**
  - **Iconosquare**
  - **ign.com**
@@ -384,6 +388,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **IndavideoEmbed**
  - **InfoQ**
  - **Instagram**
+ - **instagram:tag**: Instagram hashtag search
  - **instagram:user**: Instagram user profile
  - **Internazionale**
  - **InternetVideoArchive**
@@ -439,6 +444,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Lecture2Go**
  - **Lecturio**
  - **LecturioCourse**
+ - **LecturioDeCourse**
  - **LEGO**
  - **Lemonde**
  - **Lenta**
@@ -453,6 +459,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **LineTV**
  - **linkedin:learning**
  - **linkedin:learning:course**
+ - **LinuxAcademy**
  - **LiTV**
  - **LiveLeak**
  - **LiveLeakEmbed**
@@ -471,6 +478,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **mailru:music**: Музыка@Mail.Ru
  - **mailru:music:search**: Музыка@Mail.Ru
  - **MakerTV**
+ - **MallTV**
  - **mangomolo:live**
  - **mangomolo:video**
  - **ManyVids**
@@ -480,9 +488,12 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **MatchTV**
  - **MDR**: MDR.DE and KiKA
  - **media.ccc.de**
+ - **media.ccc.de:lists**
  - **Medialaan**
  - **Mediaset**
  - **Mediasite**
+ - **MediasiteCatalog**
+ - **MediasiteNamedCatalog**
  - **Medici**
  - **megaphone.fm**: megaphone.fm embedded players
  - **Meipai**: 美拍
@@ -540,9 +551,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **MyviEmbed**
  - **MyVisionTV**
  - **n-tv.de**
- - **natgeo**
- - **natgeo:episodeguide**
  - **natgeo:video**
+ - **NationalGeographicTV**
  - **Naver**
  - **NBA**
  - **NBC**
@@ -616,6 +626,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **NRKTVEpisodes**
  - **NRKTVSeason**
  - **NRKTVSeries**
+ - **NRLTV**
  - **ntv.ru**
  - **Nuvid**
  - **NYTimes**
@@ -625,7 +636,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **OdaTV**
  - **Odnoklassniki**
  - **OktoberfestTV**
- - **on.aol.com**
  - **OnDemandKorea**
  - **onet.pl**
  - **onet.tv**
@@ -642,6 +652,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **orf:oe1**: Radio Österreich 1
  - **orf:tvthek**: ORF TVthek
  - **OsnatelTV**
+ - **OutsideTV**
  - **PacktPub**
  - **PacktPubCourse**
  - **PandaTV**: 熊猫TV
@@ -665,7 +676,10 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Piksel**
  - **Pinkbike**
  - **Pladform**
+ - **Platzi**
+ - **PlatziCourse**
  - **play.fm**
+ - **PlayPlusTV**
  - **PlaysTV**
  - **Playtvak**: Playtvak.cz, iDNES.cz and Lidovky.cz
  - **Playvid**
@@ -690,7 +704,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **PornoXO**
  - **PornTube**
  - **PressTV**
- - **PrimeShareTV**
  - **PromptFile**
  - **prosiebensat1**: ProSiebenSat.1 Digital
  - **puhutv**
@@ -710,7 +723,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **radio.de**
  - **radiobremen**
  - **radiocanada**
- - **RadioCanadaAudioVideo**
+ - **radiocanada:audiovideo**
  - **radiofrance**
  - **RadioJavan**
  - **Rai**
@@ -757,7 +770,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **RTVS**
  - **Rudo**
  - **RUHD**
- - **RulePorn**
  - **rutube**: Rutube videos
  - **rutube:channel**: Rutube channels
  - **rutube:embed**: Rutube embedded videos
@@ -771,6 +783,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **safari:api**
  - **safari:course**: safaribooksonline.com online courses
  - **SAKTV**
+ - **SaltTV**
  - **Sapo**: SAPO Vídeos
  - **savefrom.net**
  - **SBS**: sbs.com.au
@@ -820,6 +833,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **southpark.nl**
  - **southparkstudios.dk**
  - **SpankBang**
+ - **SpankBangPlaylist**
  - **Spankwire**
  - **Spiegel**
  - **Spiegel:Article**: Articles on spiegel.de
@@ -842,7 +856,10 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **StreamCZ**
  - **StreetVoice**
  - **StretchInternet**
+ - **stv:player**
  - **SunPorno**
+ - **sverigesradio:episode**
+ - **sverigesradio:publication**
  - **SVT**
  - **SVTPage**
  - **SVTPlay**: SVT Play and Öppet arkiv
@@ -863,6 +880,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **teachertube:user:collection**: teachertube.com user and collection videos
  - **TeachingChannel**
  - **Teamcoco**
+ - **TeamTreeHouse**
  - **TechTalks**
  - **techtv.mit.edu**
  - **ted**
@@ -906,6 +924,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **ToypicsUser**: Toypics user profile
  - **TrailerAddict** (Currently broken)
  - **Trilulilu**
+ - **TruNews**
  - **TruTV**
  - **Tube8**
  - **TubiTv**
@@ -934,7 +953,9 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **TVNet**
  - **TVNoe**
  - **TVNow**
- - **TVNowList**
+ - **TVNowAnnual**
+ - **TVNowNew**
+ - **TVNowSeason**
  - **TVNowShow**
  - **tvp**: Telewizja Polska
  - **tvp:embed**: Telewizja Polska
@@ -997,7 +1018,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **video.mit.edu**
  - **VideoDetective**
  - **videofy.me**
- - **VideoMega**
  - **videomore**
  - **videomore:season**
  - **videomore:video**
@@ -1048,7 +1068,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Voot**
  - **VoxMedia**
  - **VoxMediaVolume**
- - **Vporn**
  - **vpro**: npo.nl, ntr.nl, omroepwnl.nl, zapp.nl and npo3.nl
  - **Vrak**
  - **VRT**: deredactie.be, sporza.be, cobra.be and cobra.canvas.be
@@ -1062,6 +1081,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **VVVVID**
  - **VyboryMos**
  - **Vzaar**
+ - **Wakanim**
  - **Walla**
  - **WalyTV**
  - **washingtonpost**
@@ -1085,8 +1105,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **Wistia**
  - **wnl**: npo.nl, ntr.nl, omroepwnl.nl, zapp.nl and npo3.nl
  - **WorldStarHipHop**
- - **wrzuta.pl**
- - **wrzuta.pl:playlist**
  - **WSJ**: Wall Street Journal
  - **WSJArticle**
  - **WWE**
@@ -1110,10 +1128,13 @@ Retrieved from youtube-dl [supported sites list](https://github.com/rg3/youtube-
  - **XVideos**
  - **XXXYMovies**
  - **Yahoo**: Yahoo screen and movies
+ - **yahoo:gyao**
+ - **yahoo:gyao:player**
  - **YandexDisk**
  - **yandexmusic:album**: Яндекс.Музыка - Альбом
  - **yandexmusic:playlist**: Яндекс.Музыка - Плейлист
  - **yandexmusic:track**: Яндекс.Музыка - Трек
+ - **YandexVideo**
  - **YapFiles**
  - **YesJapan**
  - **yinyuetai:video**: 音悦Tai
