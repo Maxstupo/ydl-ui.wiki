@@ -3,6 +3,7 @@
   * [[Installation]]
   * [[Interface]]
   * [[Settings]]
+    * [[Presets]]
 * Technical
   * [[Supported Sites]]
 * Misc
