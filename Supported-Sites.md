@@ -1,4 +1,4 @@
-Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2019.04.30/docs/supportedsites.md).
+Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2019.06.27/docs/supportedsites.md).
 
  - **1tv**: Первый канал
  - **1up.com**
@@ -79,7 +79,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **AudioBoom**
  - **audiomack**
  - **audiomack:album**
- - **auroravid**: AuroraVid
  - **AWAAN**
  - **awaan:live**
  - **awaan:season**
@@ -151,6 +150,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **CBSInteractive**
  - **CBSLocal**
  - **cbsnews**: CBS News
+ - **cbsnews:embed**
  - **cbsnews:livevideo**: CBS News Live Videos
  - **CBSSports**
  - **CCMA**
@@ -175,7 +175,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Clipsyndicate**
  - **CloserToTruth**
  - **CloudflareStream**
- - **cloudtime**: CloudTime
  - **Cloudy**
  - **Clubic**
  - **Clyp**
@@ -195,7 +194,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Coub**
  - **Cracked**
  - **Crackle**
- - **Criterion**
  - **CrooksAndLiars**
  - **crunchyroll**
  - **crunchyroll:playlist**
@@ -584,7 +582,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **NextTV**: 壹電視
  - **Nexx**
  - **NexxEmbed**
- - **nfb**: National Film Board of Canada
  - **nfl.com**
  - **NhkVod**
  - **nhl.com**
@@ -610,7 +607,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **nowness**
  - **nowness:playlist**
  - **nowness:series**
- - **nowvideo**: NowVideo
  - **Noz**
  - **npo**: npo.nl, ntr.nl, omroepwnl.nl, zapp.nl and npo3.nl
  - **npo.nl:live**
@@ -694,11 +690,11 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **PopcornTV**
  - **PornCom**
  - **PornerBros**
- - **PornFlip**
  - **PornHd**
  - **PornHub**: PornHub and Thumbzilla
- - **PornHubPlaylist**
- - **PornHubUserVideos**
+ - **PornHubPagedVideoList**
+ - **PornHubUser**
+ - **PornHubUserVideosUpload**
  - **Pornotube**
  - **PornoVoisines**
  - **PornoXO**
@@ -735,6 +731,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **RBMARadio**
  - **RDS**: RDS.ca
  - **RedBullTV**
+ - **RedBullTVRrnContent**
  - **Reddit**
  - **RedditR**
  - **RedTube**
@@ -806,6 +803,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **ShowRoomLive**
  - **Sina**
  - **SkylineWebcams**
+ - **SkyNews**
  - **skynewsarabia:article**
  - **skynewsarabia:video**
  - **SkySports**
@@ -1000,6 +998,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Vbox7**
  - **VeeHD**
  - **Veoh**
+ - **verystream**
  - **Vessel**
  - **Vesti**: Вести.Ru
  - **Vevo**
@@ -1023,7 +1022,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **videomore:video**
  - **VideoPremium**
  - **VideoPress**
- - **videoweed**: VideoWeed
  - **Vidio**
  - **VidLii**
  - **vidme**
@@ -1070,7 +1068,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **VoxMediaVolume**
  - **vpro**: npo.nl, ntr.nl, omroepwnl.nl, zapp.nl and npo3.nl
  - **Vrak**
- - **VRT**: deredactie.be, sporza.be, cobra.be and cobra.canvas.be
+ - **VRT**: VRT NWS, Flanders News, Flandern Info and Sporza
  - **VrtNU**: VrtNU.be
  - **vrv**
  - **vrv:series**
@@ -1100,7 +1098,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Weibo**
  - **WeiboMobile**
  - **WeiqiTV**: WQTV
- - **wholecloud**: WholeCloud
  - **Wimp**
  - **Wistia**
  - **wnl**: npo.nl, ntr.nl, omroepwnl.nl, zapp.nl and npo3.nl
