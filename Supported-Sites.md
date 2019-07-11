@@ -1,6 +1,6 @@
-Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2019.06.27/docs/supportedsites.md).
+Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2019.07.02/docs/supportedsites.md).
 
- - **1tv**: Первый канал
+- **1tv**: Первый канал
  - **1up.com**
  - **20min**
  - **220.ro**
