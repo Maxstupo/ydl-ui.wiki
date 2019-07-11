@@ -5,7 +5,7 @@ Presets allow for predefined download settings that can be applied quickly and e
 ### Regex
 Provides advanced pattern matching using [regular expressions](https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference).
 
-### Simple (available in next release v2.5.2)
+### Simple
 Provides simple pattern matching functionality that is good enough for most use cases.
 <br><br>
 `[` and `]` - Optional string (All characters escaped, no nesting)<br>
