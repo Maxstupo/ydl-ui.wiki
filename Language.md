@@ -9,4 +9,13 @@ The language selection dropdown will display the language/country for each local
 
 
 ## Format
-Locale files use a key-value format, each key represents a specific user-interface component. Certain entries support the use of...
+Locale files use a key-value format, each key represents a specific user-interface component. Certain entries support the use of templates, these are words wrapped in braces and will be replaced before being displayed.<br><br>
+`"preset_dialog.edit": "Edit Download Preset - {PresetName}"`<br>
+The template `{PresetName}` will be replaced with the name of the preset before being displayed in the user-interface.<br><br>
+Refer to the [default locale file](https://github.com/Maxstupo/ydl-ui_i18n/blob/master/locales/en/default.en.json) for available templates.<br>
+***
+Some entry values contain an ampersand (`&`) the character after this ampersand represents the access key for the control.<br><br>
+`"menustrip.file": "&File"`<br>
+`Alt+F` will activate this menustrip button.<br><br>
+`"menustrip.file.exit": "E&xit"`<br>
+`Alt+X` will activate this menustrip button (while the file menustrip is open).
