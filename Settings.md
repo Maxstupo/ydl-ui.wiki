@@ -1,4 +1,3 @@
-# Settings
 This page is an overview of what each setting does in YDL-UI. The settings window can be accessed by pressing `Ctrl+P` or clicking `Settings` in the menu strip.
 
 Settings are stored in a JSON file named `ydl-ui.json` located either alongside the YDL-UI executable, or in the `%appdata%/.ydl-ui` folder. The file located in the same directory as the executable will take load priority over the appdata settings file.
