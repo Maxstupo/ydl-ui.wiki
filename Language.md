@@ -9,7 +9,7 @@ The language selection dropdown (in the `Settings` window) will display the lang
 
 
 ## Format
-Locale files use a key-value format, each key represents a specific user-interface component. Certain entries support the use of templates, these are words wrapped in braces and will be replaced before being displayed.<br><br>
+Locale files use a JSON key-value format, each key represents a specific user-interface component. Certain entries support the use of templates, these are words wrapped in braces and will be replaced before being displayed.<br><br>
 `"preset_dialog.edit": "Edit Download Preset - {PresetName}"`<br>
 The template `{PresetName}` will be replaced with the name of the preset before being displayed in the user-interface.<br><br>
 Refer to the [default locale file](https://github.com/Maxstupo/ydl-ui_i18n/blob/master/locales/en/default.en.json) for available templates.<br>
