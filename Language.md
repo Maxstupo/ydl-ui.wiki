@@ -5,7 +5,7 @@ The [ydl-ui_i18n](https://github.com/Maxstupo/ydl-ui_i18n) repository contains a
 <br>
 ## Loading
 YDL-UI will search for locale files within a directory called `locales` located in the same folder as the `ydl-ui.json` config file. Any file with the filename pattern `*.<language_code>.json` will be loaded from this directory. <br><br>The language code can be neutral (e.g. `en` or `zh`), specific (e.g. `en-us` or `zh-Hans`), or generic text. 
-The language selection dropdown will display the language/country for each locale file. Generic text or codes unrecognized by your system will be displayed as plain text in the dropdown.
+The language selection dropdown (in the `Settings` window) will display the language/country for each locale file. Generic text or codes unrecognized by your system will be displayed as plain text in the dropdown.
 
 
 ## Format
