@@ -1,6 +1,6 @@
-Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2019.07.02/docs/supportedsites.md).
+Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2019.10.29/docs/supportedsites.md).
 
-- **1tv**: Первый канал
+ - **1tv**: Первый канал
  - **1up.com**
  - **20min**
  - **220.ro**
@@ -59,16 +59,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **ARD:mediathek**
  - **ARDBetaMediathek**
  - **Arkena**
- - **arte.tv**
  - **arte.tv:+7**
- - **arte.tv:cinema**
- - **arte.tv:concert**
- - **arte.tv:creative**
- - **arte.tv:ddc**
  - **arte.tv:embed**
- - **arte.tv:future**
- - **arte.tv:info**
- - **arte.tv:magazine**
  - **arte.tv:playlist**
  - **AsianCrush**
  - **AsianCrushPlaylist**
@@ -107,6 +99,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Bigflix**
  - **Bild**: Bild.de
  - **BiliBili**
+ - **BilibiliAudio**
+ - **BilibiliAudioAlbum**
  - **BioBioChileTV**
  - **BIQLE**
  - **BitChute**
@@ -190,6 +184,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **ComedyCentralShortname**
  - **ComedyCentralTV**
  - **CondeNast**: Condé Nast media group: Allure, Architectural Digest, Ars Technica, Bon Appétit, Brides, Condé Nast, Condé Nast Traveler, Details, Epicurious, GQ, Glamour, Golf Digest, SELF, Teen Vogue, The New Yorker, Vanity Fair, Vogue, W Magazine, WIRED
+ - **CONtv**
  - **Corus**
  - **Coub**
  - **Cracked**
@@ -232,11 +227,12 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **DiscoveryNetworksDe**
  - **DiscoveryVR**
  - **Disney**
+ - **dlive:stream**
+ - **dlive:vod**
  - **Dotsub**
  - **DouyuShow**
  - **DouyuTV**: 斗鱼
  - **DPlay**
- - **DPlayIt**
  - **DRBonanza**
  - **Dropbox**
  - **DrTuber**
@@ -314,9 +310,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **FrontendMastersCourse**
  - **FrontendMastersLesson**
  - **Funimation**
- - **FunkChannel**
- - **FunkMix**
- - **FunnyOrDie**
+ - **Funk**
  - **Fusion**
  - **Fux**
  - **FXNetworks**
@@ -345,7 +339,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Goshgay**
  - **GPUTechConf**
  - **Groupon**
- - **Hark**
  - **hbo**
  - **HearThisAt**
  - **Heise**
@@ -438,7 +431,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Lcp**
  - **LcpPlay**
  - **Le**: 乐视网
- - **Learnr**
  - **Lecture2Go**
  - **Lecturio**
  - **LecturioCourse**
@@ -459,6 +451,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **linkedin:learning:course**
  - **LinuxAcademy**
  - **LiTV**
+ - **LiveJournal**
  - **LiveLeak**
  - **LiveLeakEmbed**
  - **livestream**
@@ -471,11 +464,9 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **lynda**: lynda.com videos
  - **lynda:course**: lynda.com online courses
  - **m6**
- - **macgamestore**: MacGameStore trailers
  - **mailru**: Видео@Mail.Ru
  - **mailru:music**: Музыка@Mail.Ru
  - **mailru:music:search**: Музыка@Mail.Ru
- - **MakerTV**
  - **MallTV**
  - **mangomolo:live**
  - **mangomolo:video**
@@ -531,8 +522,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **mtg**: MTG services
  - **mtv**
  - **mtv.de**
- - **mtv81**
  - **mtv:video**
+ - **mtvjapan**
  - **mtvservices:embedded**
  - **MuenchenTV**: münchen.tv
  - **MusicPlayOn**
@@ -700,7 +691,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **PornoXO**
  - **PornTube**
  - **PressTV**
- - **PromptFile**
  - **prosiebensat1**: ProSiebenSat.1 Digital
  - **puhutv**
  - **puhutv:serie**
@@ -765,7 +755,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **rtve.es:television**
  - **RTVNH**
  - **RTVS**
- - **Rudo**
  - **RUHD**
  - **rutube**: Rutube videos
  - **rutube:channel**: Rutube channels
@@ -792,7 +781,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Seeker**
  - **SenateISVP**
  - **SendtoNews**
- - **ServingSys**
  - **Servus**
  - **Sexu**
  - **SeznamZpravy**
@@ -823,6 +811,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **soundcloud:set**
  - **soundcloud:trackstation**
  - **soundcloud:user**
+ - **SoundcloudEmbed**
  - **soundgasm**
  - **soundgasm:profile**
  - **southpark.cc.com**
@@ -891,13 +880,14 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **TeleQuebec**
  - **TeleQuebecEmission**
  - **TeleQuebecLive**
+ - **TeleQuebecSquat**
  - **TeleTask**
  - **Telewebion**
  - **TennisTV**
+ - **TenPlay**
  - **TF1**
  - **TFO**
  - **TheIntercept**
- - **theoperaplatform**
  - **ThePlatform**
  - **ThePlatformFeed**
  - **TheScene**
@@ -933,7 +923,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **tunein:topic**
  - **TunePk**
  - **Turbo**
- - **Tutv**
  - **tv.dfb.de**
  - **TV2**
  - **tv2.hu**
@@ -999,7 +988,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **VeeHD**
  - **Veoh**
  - **verystream**
- - **Vessel**
  - **Vesti**: Вести.Ru
  - **Vevo**
  - **VevoPlaylist**
@@ -1014,7 +1002,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Viddler**
  - **Videa**
  - **video.google:search**: Google Video search
- - **video.mit.edu**
  - **VideoDetective**
  - **videofy.me**
  - **videomore**
@@ -1032,7 +1019,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **vier:videos**
  - **ViewLift**
  - **ViewLiftEmbed**
- - **Viewster**
  - **Viidea**
  - **viki**
  - **viki:channel**
@@ -1098,7 +1084,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Weibo**
  - **WeiboMobile**
  - **WeiqiTV**: WQTV
- - **Wimp**
  - **Wistia**
  - **wnl**: npo.nl, ntr.nl, omroepwnl.nl, zapp.nl and npo3.nl
  - **WorldStarHipHop**
@@ -1107,9 +1092,10 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **WWE**
  - **XBef**
  - **XboxClips**
- - **XFileShare**: XFileShare based sites: DaClips, FileHoot, GorillaVid, MovPod, PowerWatch, Rapidvideo.ws, TheVideoBee, Vidto, Streamin.To, XVIDSTAGE, Vid ABC, VidBom, vidlo, RapidVideo.TV, FastVideo.me
+ - **XFileShare**: XFileShare based sites: ClipWatching, GoUnlimited, GoVid, HolaVid, Streamty, TheVideoBee, Uqload, VidBom, vidlo, VidLocker, VidShare, VUp, XVideoSharing
  - **XHamster**
  - **XHamsterEmbed**
+ - **XHamsterUser**
  - **xiami:album**: 虾米音乐 - 专辑
  - **xiami:artist**: 虾米音乐 - 歌手
  - **xiami:collection**: 虾米音乐 - 精选集
@@ -1127,6 +1113,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Yahoo**: Yahoo screen and movies
  - **yahoo:gyao**
  - **yahoo:gyao:player**
+ - **yahoo:japannews**: Yahoo! Japan News
  - **YandexDisk**
  - **yandexmusic:album**: Яндекс.Музыка - Альбом
  - **yandexmusic:playlist**: Яндекс.Музыка - Плейлист
