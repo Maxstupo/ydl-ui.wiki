@@ -19,7 +19,7 @@ In order to insert keywords or understand what specific keywords do right-click 
 
 ![](https://i.gyazo.com/90244c3d489d12c3a48e9a7cea655f0b.png)
 
-For more information regarding filename templates refer to [youtube-dl documention](https://github.com/ytdl-org/youtube-dl/blob/2019.07.02/README.md#output-template).
+For more information regarding filename templates refer to [youtube-dl documention](https://github.com/ytdl-org/youtube-dl/blob/2019.10.29/README.md#output-template).
 
 ## Download Archive
 The download archive textbox refers to a file containing previously downloaded videos, youtube-dl will not re-download any videos listed within this file.
