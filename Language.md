@@ -1,4 +1,4 @@
-The next release of YDL-UI will support multiple languages, the current user-interface language can be changed in `Settings > General`.
+YDL-UI supports multiple languages, the current user-interface language can be changed in `Settings > General`.
 
 ## Locale Files
 The [ydl-ui_i18n](https://github.com/Maxstupo/ydl-ui_i18n) repository contains all locale files for YDL-UI.
