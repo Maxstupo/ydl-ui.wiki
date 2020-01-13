@@ -1,6 +1,6 @@
 This page is an overview of what each setting does in YDL-UI. The settings window can be accessed by pressing `Ctrl+P` or clicking `Settings` in the menu strip.
 
-Settings are stored in a JSON file named `ydl-ui.json` located either alongside the YDL-UI executable, or in the `%appdata%/.ydl-ui` folder. The file located in the same directory as the executable will take load priority over the appdata settings file.
+Settings are stored in a JSON file named `ydl-ui.json` located alongside the YDL-UI executable.
 
 ## Overview
 
@@ -18,10 +18,7 @@ Settings are stored in a JSON file named `ydl-ui.json` located either alongside 
 * **Default Download Directory** - The download dialog will use this custom download directory path if specified, otherwise the user's video library path will be used.
 
 ### Binaries
-The filepaths to `youtube-dl.exe` and `ffmpeg.exe` are listed in this tab.
+The filepaths to `youtube-dl.exe` and `ffmpeg.exe` are listed in this tab, they must be specified.
 
-Using the portable edition these paths must be specified. 
-The standalone edition is packaged with the two binaries and will be automatically extracted on startup to a sub-folder located in `%temp%`, this folder will be deleted when YDL-UI closes. Optionally you can specify custom binaries to use instead of the embedded ones.
-
-You can update youtube-dl with the update button, this requires a custom filepath to be specified for youtube-dl.
+You can update youtube-dl with the update button.
 (Please Note: That updating youtube-dl has the possibility to cause compatibility issues between YDL-UI and youtube-dl.)
