@@ -4,7 +4,6 @@
 
 ### Installation 
 1. Download the [latest release](../releases) and extract it to a directory of your choice.
-2. Note: If you are using the Portable edition you will need to keep `ydl-ui.json` and `download-list.json` files in the same folder that the YDL-UI executable is located in.
 
 ### Basic Usage
 1. Start YDL-UI by running the executable.
