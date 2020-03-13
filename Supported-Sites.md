@@ -1,4 +1,4 @@
-Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2020.01.01/docs/supportedsites.md).
+Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2020.03.08/docs/supportedsites.md).
 
  - **1tv**: Первый канал
  - **1up.com**
@@ -390,7 +390,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **JeuxVideo**
  - **Joj**
  - **Jove**
- - **jpopsuki.tv**
  - **JWPlatform**
  - **Kakao**
  - **Kaltura**
@@ -629,7 +628,6 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **OutsideTV**
  - **PacktPub**
  - **PacktPubCourse**
- - **PandaTV**: 熊猫TV
  - **pandora.tv**: 판도라TV
  - **ParamountNetwork**
  - **parliamentlive.tv**: UK parliament videos
@@ -665,6 +663,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Pokemon**
  - **PolskieRadio**
  - **PolskieRadioCategory**
+ - **Popcorntimes**
  - **PopcornTV**
  - **PornCom**
  - **PornerBros**
@@ -1006,8 +1005,8 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Vidzi**
  - **vier**: vier.be and vijf.be
  - **vier:videos**
- - **ViewLift**
- - **ViewLiftEmbed**
+ - **viewlift**
+ - **viewlift:embed**
  - **Viidea**
  - **viki**
  - **viki:channel**
