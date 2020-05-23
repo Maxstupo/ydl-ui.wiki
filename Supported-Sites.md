@@ -1,4 +1,4 @@
-Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2020.03.08/docs/supportedsites.md).
+Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2020.05.08/docs/supportedsites.md).
 
  - **1tv**: Первый канал
  - **1up.com**
@@ -99,6 +99,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **BiliBili**
  - **BilibiliAudio**
  - **BilibiliAudioAlbum**
+ - **BiliBiliPlayer**
  - **BioBioChileTV**
  - **BIQLE**
  - **BitChute**
@@ -497,6 +498,7 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **MNetTV**
  - **MoeVideo**: LetitBit video services: moevideo.net, playreplay.net and videochart.net
  - **Mofosex**
+ - **MofosexEmbed**
  - **Mojvideo**
  - **Morningstar**: morningstar.com
  - **Motherless**
@@ -619,11 +621,21 @@ Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/you
  - **Ooyala**
  - **OoyalaExternal**
  - **OraTV**
+ - **orf:burgenland**: Radio Burgenland
  - **orf:fm4**: radio FM4
  - **orf:fm4:story**: fm4.orf.at stories
  - **orf:iptv**: iptv.ORF.at
+ - **orf:kaernten**: Radio Kärnten
+ - **orf:noe**: Radio Niederösterreich
+ - **orf:oberoesterreich**: Radio Oberösterreich
  - **orf:oe1**: Radio Österreich 1
+ - **orf:oe3**: Radio Österreich 3
+ - **orf:salzburg**: Radio Salzburg
+ - **orf:steiermark**: Radio Steiermark
+ - **orf:tirol**: Radio Tirol
  - **orf:tvthek**: ORF TVthek
+ - **orf:vorarlberg**: Radio Vorarlberg
+ - **orf:wien**: Radio Wien
  - **OsnatelTV**
  - **OutsideTV**
  - **PacktPub**
