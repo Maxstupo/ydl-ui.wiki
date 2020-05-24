@@ -17,4 +17,4 @@ When configuring `OpenWith` for YDL-UI ensure the file path to YDL-UI's executab
 
 ![](https://i.gyazo.com/c271f11aafd28b8c4213ac21cc1438d4.png)
 
-Once setup you will be able to right-click on pages, links, or tabs and open with YDL-UI.
+Once setup you will be able to right-click on pages, links, or tabs and open with YDL-UI. [[Presets]] with URL matching makes this setup very powerful.
