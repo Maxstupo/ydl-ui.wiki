@@ -1,4 +1,4 @@
-Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2020.05.08/docs/supportedsites.md).
+Retrieved from youtube-dl [supported sites list](https://github.com/ytdl-org/youtube-dl/blob/2020.07.28/docs/supportedsites.md).
 
  - **1tv**: Первый канал
  - **1up.com**
